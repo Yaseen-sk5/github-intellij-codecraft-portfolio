@@ -8,5 +8,12 @@ public class DataTypes {
 
     System.out.println("name:" + name + ", age:" + age + " , height:" + height);
 
+    int age2 = 27;
+    double height2 = 6.2;
+    float weight = 12.3f;
+    String name2 = "yaseen";
+    boolean married2 = false;
+
+    System.out.println("name:" + name2 + ", age:" + age2 + " , height:" + height2 + " , weight:" + weight + ", married:" + married2);
     }
 }
